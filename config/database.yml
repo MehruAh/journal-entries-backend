@@ -1,0 +1,44 @@
+development:
+  adapter: postgresql
+  encoding: utf8
+  database: journal_entries_dev
+  pool: 500
+  username: postgres
+  password: 12345
+  host: localhost
+
+test:
+  adapter: postgresql
+  encoding: utf8
+  database: journal_entries_test
+  pool: 500
+  username: postgres
+  password: 12345
+  host: localhost
+
+alpha:
+  adapter: postgresql
+  encoding: utf8
+  database: journal_entries_alpha
+  pool: 500
+  username: postgres
+  password: 12345
+  host: localhost
+
+beta:
+  adapter: postgresql
+  encoding: utf8
+  database: journal_entries_beta
+  pool: 500
+  username: postgres
+  password: 12345
+  host: localhost
+
+production:
+  adapter: postgresql
+  encoding: utf8
+  database: journal_entries_entries
+  pool: 500
+  username: postgres
+  password: 12345
+  host: localhost
